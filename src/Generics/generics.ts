@@ -14,7 +14,7 @@ function printValues<T, U>(value1: T, value2: U): void {
   console.log("Value 1:", value1);
   console.log("Value 2:", value2);
 }
-
+ 
 printValues<string, number>("Ashif", 123);
 
 //! Real world Ex
