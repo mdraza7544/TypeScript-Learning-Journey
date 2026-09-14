@@ -46,3 +46,5 @@ This repository is actively being updated as part of my TypeScript learning jour
 ⭐ Support
 If you find this repository helpful, feel free to star it and follow my learning journey.
 
+Author: Md Ashif
+
